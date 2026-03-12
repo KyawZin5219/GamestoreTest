@@ -5837,7 +5837,7 @@ document.addEventListener("DOMContentLoaded", loadAdminStatus);
     // 🔒 BROWSER DETECTION LOGIC (BLACK SCREEN FIX)
     setTimeout(function() {
         // 1. Telegram Web App ဟုတ်မဟုတ် စစ်ဆေးခြင်း
-        let isTelegram = false;
+        let isTelegram = true;
         if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData) {
             isTelegram = true;
         }
